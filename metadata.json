@@ -1,0 +1,6 @@
+{
+  "name": "Beat Studio",
+  "description": "Audio-reactive beat visualizer and video editor with multi-track timeline, MIDI extraction, themes, stickers, safe zones, and MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
